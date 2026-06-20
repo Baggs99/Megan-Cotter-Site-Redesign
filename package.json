@@ -1,0 +1,16 @@
+{
+  "name": "megancotterri.com-but-better",
+  "version": "1.0.0",
+  "description": "A static campaign website for Rhode Island State Representative Megan Cotter (District 39 — Exeter, Hopkinton, Richmond). Built with plain HTML, CSS, and vanilla JS. No frameworks, no build step.",
+  "main": "site.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "playwright": "^1.61.0"
+  }
+}

@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meet Megan | Representative Megan Cotter</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@300;400;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  
+<style>
+    html { scroll-behavior: smooth; }
+    /* ===================================================================
+       ORIGINAL WIX SITE REPLICA - BASE STYLES
+       =================================================================== */
+    :root {
+      --wix-blue: #295096;
+      --wix-blue-dark: #1b386f;
+      --wix-red: #d13030;
+      --wix-red-dark: #b02424;
+      --wix-text: #2f2e2e;
+      --wix-text-light: #5e5e5e;
+      --wix-bg-gray: #f6f6f6;
+      --wix-border: #dcdcdc;
+      
+      --font-heading: 'Montserrat', sans-serif;
+      --font-body: 'Open Sans', sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    
+    body {
+      font-family: var(--font-body);
+      color: var(--wix-text);
+      background-color: #ffffff;
+      line-height: 1.6;
+      font-size: 15px;
+    }
+
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; color: inherit; }
+    
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* ===================================================================
+       HEADER / NAV
+       =================================================================== */
+    header {
+      background-color: var(--wix-blue);
+      color: white;
+      padding: 15px 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+
+    .header-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .logo-container {
+      display: flex;
+      align-items: center;
+    }
+
+    .logo-box {
+      display: flex;
+      align-items: center;
+    }
+    .logo-box img {
+      height: 70px;
+      width: auto;
+    }
+
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+      list-style: none;
+      font-family: var(--font-heading);
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .nav-menu a {
+      color: white;
+      transition: opacity 0.2s;
+    }
+
+    .nav-menu a:hover {
+      opacity: 0.8;
+    }
+
+    .nav-menu .active {
+      font-weight: 700;
+    }
+
+    .nav-donate {
+      background-color: var(--wix-red);
+      color: white !important;
+      padding: 8px 20px;
+      border-radius: 20px;
+      font-weight: 600;
+      transition: background-color 0.2s;
+    }
+    .nav-donate:hover {
+      background-color: var(--wix-red-dark);
+    }
+
+    /* ===================================================================
+       HERO
+       =================================================================== */
+    .hero {
+      position: relative;
+      height: 450px;
+      background-image: url('assets/images/hero/hero-megan-cotter.jpg');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+    }
+
+    .hero-content {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 0 40px;
+      width: 100%;
+    }
+
+    .hero h1 {
+      font-family: var(--font-heading);
+      font-size: 54px;
+      font-weight: 700;
+      color: var(--wix-blue);
+      margin-bottom: 15px;
+      letter-spacing: -1px;
+    }
+
+    .hero p {
+      background-color: rgba(255, 255, 255, 0.9);
+      color: var(--wix-blue);
+      padding: 15px 25px;
+      max-width: 500px;
+      font-size: 15px;
+      font-weight: 600;
+      line-height: 1.5;
+      border-radius: 2px;
+    }
+
+    /* ===================================================================
+       ABOUT
+       =================================================================== */
+    .section-title {
+      font-family: var(--font-heading);
+      font-size: 32px;
+      font-weight: 600;
+      color: var(--wix-text);
+      margin-bottom: 30px;
+    }
+
+    .about {
+      padding: 60px 0 40px;
+      background-color: #ffffff;
+    }
+
+    .about-box {
+      border: 1px solid var(--wix-blue);
+      padding: 40px;
+      max-width: 800px;
+      margin: 0 auto;
+      border-radius: 4px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    }
+
+    .about-box p {
+      font-size: 16px;
+      text-align: center;
+      color: var(--wix-text);
+    }
+
+    .about-box a {
+      color: var(--wix-blue);
+      text-decoration: underline;
+      font-weight: 600;
+    }
+
+    /* ===================================================================
+       ACTION CARDS (Volunteer / Donate / Subscribe)
+       =================================================================== */
+    .actions {
+      padding: 0 0 60px;
+      background-color: #ffffff;
+    }
+
+    .action-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+      max-width: 850px;
+      margin: 0 auto;
+    }
+
+    .action-card {
+      border: 1px solid var(--wix-gold, #e8c56b);
+      padding: 35px 25px;
+      text-align: center;
+      border-radius: 4px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      background-color: #ffffff;
+    }
+
+    .action-card h3 {
+      font-family: var(--font-heading);
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 15px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .action-card p {
+      font-size: 14px;
+      color: var(--wix-text-light);
+      margin-bottom: 25px;
+      flex-grow: 1;
+    }
+
+    .btn-solid-blue {
+      background-color: var(--wix-blue);
+      color: white;
+      padding: 10px 25px;
+      border-radius: 25px;
+      font-weight: 600;
+      font-size: 14px;
+      display: inline-block;
+    }
+
+    .contact-strip {
+      text-align: center;
+      padding: 20px 0;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .contact-strip a {
+      color: var(--wix-blue);
+    }
+
+    .social-icons {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 15px;
+    }
+
+    .social-icon {
+      width: 32px;
+      height: 32px;
+      background-color: transparent;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+    }
+
+
+    /* ===================================================================
+       DELIVERING
+       =================================================================== */
+    .delivering {
+      padding: 60px 0;
+      background-color: var(--wix-bg-gray);
+    }
+
+    .deliver-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .deliver-card {
+      background-color: white;
+      border: 1px solid var(--wix-blue);
+      padding: 25px 20px;
+      border-radius: 4px;
+    }
+
+    .deliver-card h3 {
+      font-family: var(--font-heading);
+      font-size: 18px;
+      color: var(--wix-blue);
+      margin-bottom: 20px;
+      border-bottom: 1px solid #eee;
+      padding-bottom: 10px;
+    }
+
+    .deliver-list {
+      list-style: none;
+    }
+
+    .deliver-list li {
+      position: relative;
+      padding-left: 25px;
+      margin-bottom: 15px;
+      font-size: 13px;
+      color: var(--wix-text);
+    }
+
+    .deliver-list li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--wix-red);
+      font-weight: bold;
+      font-size: 16px;
+    }
+
+    /* ===================================================================
+       PRIORITIES
+       =================================================================== */
+    .priorities {
+      padding: 60px 0;
+      background-color: #ffffff;
+    }
+
+    .priorities p.intro {
+      max-width: 800px;
+      margin-bottom: 40px;
+      font-size: 15px;
+      color: var(--wix-text);
+    }
+
+    .prio-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      max-width: 850px;
+      margin: 0 auto;
+    }
+
+    .prio-card {
+      width: calc(33.333% - 14px);
+      border: 1px solid var(--wix-gold, #e8c56b);
+      border-radius: 8px;
+      padding: 25px 15px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* Centering the bottom two cards */
+    .prio-grid .prio-card:nth-child(4) {
+      margin-left: 16.666%;
+    }
+    .prio-grid .prio-card:nth-child(5) {
+      margin-right: 16.666%;
+    }
+
+    .prio-img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 20px;
+      border: 3px solid white;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .prio-card h3 {
+      font-family: var(--font-heading);
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--wix-text);
+      line-height: 1.3;
+    }
+
+    /* ===================================================================
+       WHAT'S NEW
+       =================================================================== */
+    .news {
+      padding: 60px 0;
+      background-color: var(--wix-bg-gray);
+    }
+
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 25px;
+    }
+
+    .news-card {
+      background-color: white;
+      border: 1px solid var(--wix-blue);
+      border-radius: 8px;
+      padding: 30px;
+    }
+
+    .news-card h3 {
+      font-family: var(--font-heading);
+      font-size: 18px;
+      color: var(--wix-blue);
+      margin-bottom: 15px;
+      line-height: 1.4;
+    }
+
+    .news-card p {
+      font-size: 14px;
+      color: var(--wix-text-light);
+      margin-bottom: 20px;
+    }
+
+    .news-card a {
+      font-size: 13px;
+      color: var(--wix-blue);
+      font-weight: 600;
+      text-decoration: underline;
+    }
+
+    /* ===================================================================
+       ENDORSEMENTS
+       =================================================================== */
+    .endorsements {
+      padding: 60px 0;
+      background-color: #ffffff;
+      text-align: center;
+    }
+
+    .endorsements h2 {
+      font-family: var(--font-heading);
+      font-size: 24px;
+      color: var(--wix-blue);
+      margin-bottom: 40px;
+    }
+
+    .logo-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .logo-item {
+      border: 1px solid var(--wix-gold, #e8c56b);
+      border-radius: 8px;
+      padding: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 90px;
+      font-family: var(--font-heading);
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--wix-blue);
+      text-align: center;
+      line-height: 1.2;
+    }
+
+    .logo-item img {
+      max-height: 100%;
+      max-width: 100%;
+      object-fit: contain;
+    }
+
+    /* ===================================================================
+       CTA BAND
+       =================================================================== */
+    .cta-band {
+      background-color: var(--wix-blue);
+      color: white;
+      text-align: center;
+      padding: 60px 0;
+    }
+    .cta-band h2 {
+      font-family: var(--font-heading);
+      font-size: 28px;
+      margin-bottom: 25px;
+    }
+    .cta-form {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      max-width: 500px;
+      margin: 0 auto;
+    }
+    .cta-form input {
+      flex-grow: 1;
+      padding: 12px 15px;
+      border: none;
+      border-radius: 4px;
+      font-family: var(--font-body);
+      font-size: 15px;
+    }
+    .btn-solid-white {
+      background-color: white;
+      color: var(--wix-blue);
+      border: none;
+      padding: 12px 25px;
+      border-radius: 4px;
+      font-weight: 700;
+      cursor: pointer;
+      font-size: 15px;
+      transition: background-color 0.2s;
+    }
+    .btn-solid-white:hover {
+      background-color: #f0f0f0;
+    }
+    .cta-thanks {
+      font-size: 18px;
+      font-weight: 600;
+      padding: 15px 0;
+    }
+
+    /* ===================================================================
+       MOBILE MENU
+       =================================================================== */
+    .nav-toggle {
+      display: none;
+      background: none;
+      border: 0;
+      cursor: pointer;
+      width: 30px;
+      height: 20px;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .nav-toggle span {
+      display: block;
+      width: 100%;
+      height: 3px;
+      background-color: white;
+      border-radius: 2px;
+    }
+
+    @media (max-width: 768px) {
+      .nav-menu {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        background-color: var(--wix-blue);
+        padding: 20px 0;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      }
+      .nav-menu.active {
+        display: flex;
+      }
+      .nav-toggle {
+        display: flex;
+      }
+      .nav-donate {
+        display: inline-block;
+        margin-top: 10px;
+      }
+      .cta-form {
+        flex-direction: column;
+        padding: 0 20px;
+      }
+    }
+
+    /* ===================================================================
+       FOOTER
+       =================================================================== */
+    footer {
+      background-color: var(--wix-blue);
+      color: white;
+      padding: 40px 0 20px;
+      text-align: center;
+    }
+
+    .footer-nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-bottom: 25px;
+      font-size: 13px;
+    }
+
+    .footer-nav a:hover { text-decoration: underline; }
+
+    .footer-social {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+
+    .footer-social .social-icon {
+      background-color: transparent;
+      border: none;
+    }
+
+
+    .footer-bottom {
+      font-size: 12px;
+    }
+  
+    /* MEET MEGAN SPECIFIC STYLES */
+    .nav-menu .active {
+      background-color: white;
+      color: var(--wix-blue) !important;
+      padding: 8px 15px;
+    }
+    
+    .meet-megan-page {
+      padding: 60px 20px;
+      max-width: 980px;
+      margin: 0 auto;
+    }
+    .page-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 42px;
+      font-weight: 500;
+      color: var(--wix-text);
+      text-align: center;
+      margin-bottom: 50px;
+      letter-spacing: 1px;
+    }
+    .meet-grid {
+      display: flex;
+      gap: 50px;
+    }
+    .meet-text {
+      flex: 1;
+      font-family: var(--font-body);
+      font-size: 15px;
+      color: var(--wix-text);
+      line-height: 1.6;
+    }
+    .meet-text h2 {
+      font-family: var(--font-heading);
+      font-size: 22px;
+      font-weight: 400;
+      margin-bottom: 25px;
+      color: var(--wix-text);
+    }
+    .meet-text p {
+      margin-bottom: 20px;
+    }
+    .meet-text a {
+      color: var(--wix-blue);
+      text-decoration: underline;
+    }
+    .meet-sidebar {
+      width: 300px;
+      flex-shrink: 0;
+    }
+    .sidebar-photo {
+      width: 100%;
+      height: auto;
+      margin-bottom: 20px;
+    }
+    .btn-solid-red {
+      display: block;
+      background-color: var(--wix-red);
+      color: white;
+      text-align: center;
+      padding: 12px;
+      border-radius: 25px;
+      font-weight: 600;
+      margin-bottom: 15px;
+      font-family: var(--font-body);
+      font-size: 14px;
+      transition: background-color 0.2s;
+    }
+    .btn-solid-red:hover {
+      background-color: var(--wix-red-dark);
+      color: white;
+    }
+    .sidebar-text {
+      font-size: 13px;
+      text-align: center;
+      margin-bottom: 25px;
+      color: var(--wix-text);
+      line-height: 1.4;
+      padding: 0 10px;
+    }@media (max-width: 800px) {
+      .meet-grid {
+        flex-direction: column;
+      }
+      .meet-sidebar {
+        width: 100%;
+        max-width: 400px;
+        margin: 0 auto;
+        order: -1; /* Move photo to top on mobile */
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+<header>
+    <div class="header-inner">
+      <div class="logo-container">
+        <div class="logo-box">
+          <img src="assets/images/logo.png" alt="Megan Cotter for District 39">
+        </div>
+      </div>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" >Home</a></li>
+        <li><a href="meet-megan.html" class="active">Meet Megan</a></li>
+        <li><a href="issues.html">Issues</a></li>
+        <li><a href="get-involved.html">Get Involved</a></li>
+        <li><a href="vote.html">Vote</a></li>
+        <li><a href="community.html">Community</a></li>
+        <li><a href="https://secure.actblue.com/donate/friends-of-megan-1?refcode=directory" target="_blank" class="nav-donate">Donate</a></li>
+      </ul>
+    </div>
+  </header>
+
+<div class="meet-megan-page">
+    <h1 class="page-title">Meet Megan</h1>
+    
+    <div class="meet-grid">
+      <div class="meet-text">
+        <h2>Dear Neighbor,</h2>
+        
+        <p>My name is Megan Cotter, and I am the State Representative for District 39 in Richmond, Hopkinton, and Exeter. When I ran, I knocked on doors after work and on weekends, and I heard concerns about rising taxes, trash services, funding for our schools and protecting our open spaces. I met many caring people who, like me, were nervous about the future.</p>
+
+        <p>As a working mom, I went to the State House to get things done. Rhode Island families deserve better from state government, and we need a voice in the General Assembly that understands this district, and promotes compassion and unity over hatred and division, and gets things done.</p>
+
+        <p>I learned these values from my father. I grew up on Hilltop Avenue in Providence – mom was a waitress and dad sold heating and air conditioning systems. My parents divorced, but my dad was my everything.</p>
+
+        <p>He could tell you what was wrong with your boiler from hearing it over the phone. He took us to church every Sunday at St. Augustine's. He taught us kindness. When the church offered meals to homeless people, he made sure we all helped.</p>
+
+        <p>He taught us to work hard. At Classical High School, I served as class treasurer and played basketball. I waited tables after school at Newport Creamery. I was a triple major at the University of Rhode Island -- in English, Comparative Literature, and Classical Studies. It was a lot of work, but I was raised to believe that education was important.</p>
+
+        <p>In college, I met my amazing husband, Chris, and soon we had three children. I realized daycare would take my whole paycheck, so I stayed home during the day and waitressed at night. Chris worked full time, and we barely saw each other. The rent, utilities, healthcare and student loans were suffocating. I understand what it means to stretch a budget, and I know the impact of rising prices on a family.</p>
+
+        <p>Like many families, we dug in. When my kids started school, I went back to work. I got a sales job in the food industry. I was the only woman on my team. I hustled and moved up the ladder, eventually landing a job traveling the country to help a local seafood company become one of the largest players in the industry. I was a top performer, but I learned my male colleagues were paid twice as much, so I moved to a company that believes in equal pay for equal work. Over my career, I have learned a lot about the role of small businesses in our economy and the challenges that women face in the workforce.</p>
+
+        <p>After years of scrimping and saving, Chris and I bought a house in Exeter. The strong schools and natural beauty make the area a perfect place to raise a family. Our kids are thriving in the public schools, but a quality public education should not create a local tax burden if the state won't fund their fair share. Every family in Rhode Island should have the chance to own a home and send their kids to great schools. As your state representative, I fought for and won more state funding for our schools without new taxes.</p>
+
+        <p>In 2016, my father -- the man who taught me caring -- was diagnosed with stage 4 colon cancer. He kept his sense of humor even through chemotherapy. "Things could always be worse," he would say. At 57, he passed away.</p>
+
+        <p>I saw how big the healthcare bills were. How many people wait too long to go to the doctor because of the cost? I believe everyone should have access to quality, affordable healthcare. So last year I worked with RIPTA to get funding for Wood River Health to purchase a new van for our community. I will keep bringing people together to work toward practical solutions.</p>
+
+        <p>Around the one-year anniversary of my father's death, a battery explosion burned our home to the ground. We lost everything we owned, but we gained something more important: a new understanding of community.</p>
+
+        <p>I raced home to find my husband and son in an ambulance -- cold but safe. The other kids were at school. Immediately neighbors started looking, and found our dog, Toast.</p>
+
+        <p>In the following days, we visited the site where our home used to stand. I will never forget the neighbor who took off her scarf and put it around my neck saying: don't worry, you are going to get through this. I still have that scarf.</p>
+
+        <p>Help came from every direction. We never asked, but neighbors, friends and strangers stepped up to help. They took the worst experience in our children's lives and transformed it into a lesson about generosity. So, when given a choice, we did not hesitate to rebuild. This was where our children should grow up.</p>
+
+        <p>These memories came back during the 2023 Exeter brush fire. I went to the scene with food for the firefighters and residents. The fire got dangerously close to houses, but our brave volunteer firefighters stopped it. Afterwards, one of our amazing fire chiefs explained that the state wasn't doing enough to manage our forest to prevent future fires.</p>
+
+        <p>We needed action. I wrote legislation to create a commission on forest management and fire prevention, and the commission heard the same thing from fire departments and state environmental experts: our state has ignored our forests for years. I spent a lot of time educating other elected officials about our rural concerns: they didn't know that Rhode Island has lost more than 200,000 acres of farmland since the 1950s.</p>
+
+        <p>Through hard work, we added funding for rangers and forest management to the budget, and $5 million for farm preservation, $5 million for forest management, and $3 million for open space to the state's green bond. So many people worked hard for this huge win for rural communities.</p>
+
+        <p>I listened to the community, I worked collaboratively at the State House, and we got results. I am very proud that we increased the tax exemption for Social Security and retirement income and restored cost of living adjustments for retirees. I am proud that in my first term I secured more funding for schools.</p>
+
+        <p>My family is committed to giving back to the community that gave us so much. We are active in our church, we donate, we volunteer, and we keep an ear open for families who need a hand or a meal. I ran for office because I am committed to this community and the values that I see every day throughout Hopkinton, Exeter, and Richmond. We need leaders who can bring us together across differences -- not further divide us -- to demand dignity for every Rhode Islander. That work is not done, so I'm running again -- the State House still needs a big dose of good old rural Rhode Island common sense.</p>
+
+        <p>I am not a career politician. I am a working mom who stands up for families. I know that if we work together we can make real progress, because I've seen it happen. I'd love to hear your ideas for our community. Feel free to reach out to me at <a href="mailto:Megan@MeganCotterRI.com">Megan@MeganCotterRI.com</a> or 401-541-5588.</p>
+
+        <p>Representing you and the people of District 39 has been a great honor and truly inspiring. I respectfully ask for your vote on November 5th.</p>
+      </div>
+
+      <div class="meet-sidebar">
+        <img src="images/megan-vertical.png" alt="Megan Cotter" class="sidebar-photo">
+        
+        <a href="vote.html" class="btn-solid-red">Learn About 3 Ways to Vote</a>
+        <br>
+        <a href="get-involved.html" class="btn-solid-red">Volunteer</a>
+        <p class="sidebar-text">Sign up to get involved and spread the word about our campaign.</p>
+        
+        <a href="https://secure.actblue.com/donate/friends-of-megan-1?refcode=directory" target="_blank" class="btn-solid-red">Donate</a>
+        <p class="sidebar-text">Our campaign is funded by the people, not corporate PAC money.</p>
+      </div>
+    </div>
+  </div>
+
+<footer>
+    <div class="container">
+      <div class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="meet-megan.html">Meet Megan</a>
+        <a href="issues.html">Issues</a>
+        <a href="get-involved.html">Get Involved</a>
+        <a href="vote.html">Vote</a>
+        <a href="community.html">Community</a>
+      </div>
+      <div class="footer-social">
+        <a href="https://www.facebook.com/CotterforRI" target="_blank" rel="noopener" class="social-icon facebook" aria-label="Facebook"><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path fill="#1877F2" d="M24 12.073C24 5.404 18.627 0 12 0S0 5.404 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.43c0-3.014 1.792-4.682 4.533-4.682 1.312 0 2.686.236 2.686.236v2.964h-1.513c-1.491 0-1.956.93-1.956 1.886v2.266h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/><path fill="#fff" d="M16.671 15.563l.532-3.49h-3.328V9.807c0-.955.465-1.886 1.956-1.886h1.513V4.957s-1.374-.236-2.686-.236c-2.741 0-4.533 1.668-4.533 4.682v2.644H7.078v3.49h3.047V24a12.13 12.13 0 003.75 0v-8.437h2.796z"/></svg></a>
+        <a href="https://twitter.com/CotterforRI" target="_blank" rel="noopener" class="social-icon twitter" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#000"/><path fill="#fff" d="M13.158 10.775 18.434 5h-1.25l-4.58 5.014L8.946 5H4.727l5.532 7.882L4.727 19h1.25l4.836-5.295L14.66 19h4.219l-5.722-8.225zm-1.712 1.874-.56-.785-4.46-6.243h1.92l3.6 5.04.56.785 4.679 6.55h-1.92l-3.819-5.347z"/></svg></a>
+        <a href="https://bsky.app/profile/cotterforri.bsky.social" target="_blank" rel="noopener" class="social-icon bluesky" aria-label="Bluesky"><svg viewBox="0 0 24 24" width="30" height="30" fill="#1185FE" aria-hidden="true"><path d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.905C2.566 1.07 1.018 1.46.517 4.383.08 6.91 0 7.309 0 7.526c0 1.378 2.016 2.228 3.513 2.502C1.353 10.22.427 11.233.27 12.635c-.201 1.815 1.258 2.535 4.364 1.722-.962 1.411-1.012 3.018.665 4.545 1.547 1.41 4.795.836 6.701-1.503 1.906 2.339 5.154 2.913 6.701 1.503 1.677-1.527 1.627-3.134.665-4.545 3.106.813 4.565.093 4.364-1.722-.157-1.402-1.083-2.415-3.243-2.607 1.497-.274 3.513-1.124 3.513-2.502 0-.217-.08-.616-.517-3.143-.501-2.923-2.049-3.313-4.685-1.512C16.046 4.747 13.087 8.686 12 10.8z"/></svg></a>
+      </div>
+      <div class="footer-bottom">
+        <p>Megan@megancotterri.com</p>
+        <p style="margin-top: 10px;">Paid for by Friends of Megan Cotter</p>
+        <p>© 2026 by Megan Cotter.</p>
+      </div>
+    </div>
+  </footer>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+      // Mobile Nav Toggle
+      var navToggle = document.getElementById('nav-toggle');
+      var navMenu = document.getElementById('nav-menu');
+      if (navToggle && navMenu) {
+        navToggle.addEventListener('click', function() {
+          navMenu.classList.toggle('active');
+        });
+      }
+
+      // Newsletter Signup
+      var signupForm = document.getElementById('signup-form');
+      var signupThanks = document.getElementById('signup-thanks');
+      if (signupForm && signupThanks) {
+        signupForm.addEventListener('submit', function(e) {
+          e.preventDefault();
+          signupForm.style.display = 'none';
+          signupThanks.style.display = 'block';
+        });
+      }
+    });
+  </script>
+</body>
+</html>
