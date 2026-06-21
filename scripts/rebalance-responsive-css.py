@@ -145,34 +145,45 @@ responsive_css = """
       }
 
       .hero {
-        height: 500px;
-        background-position: 64% center;
+        height: auto;
+        display: block;
+        background-color: #ffffff;
+        background-size: auto 430px;
+        background-position: 70% top;
+        background-repeat: no-repeat;
+        padding-top: 430px;
       }
 
       .hero::before {
+        height: 430px;
+        bottom: auto;
         background: linear-gradient(
           90deg,
-          rgba(12, 30, 68, 0.76) 0%,
-          rgba(12, 30, 68, 0.58) 42%,
-          rgba(12, 30, 68, 0.18) 68%,
-          rgba(12, 30, 68, 0) 88%
+          rgba(12, 30, 68, 0.46) 0%,
+          rgba(12, 30, 68, 0.22) 38%,
+          rgba(12, 30, 68, 0) 70%
         );
       }
 
       .hero-content {
-        align-self: flex-end;
-        padding: 0 24px 58px;
+        background-color: #ffffff;
+        box-shadow: 0 -8px 18px rgba(0,0,0,0.06);
+        padding: 26px 22px 34px;
       }
 
       .hero h1 {
         font-size: clamp(34px, 7vw, 44px);
-        max-width: 78%;
+        color: var(--wix-blue);
+        max-width: none;
         line-height: 1.05;
+        text-shadow: none;
       }
 
       .hero p {
-        width: min(62vw, 410px);
-        padding: 13px 18px;
+        width: 100%;
+        max-width: 520px;
+        background-color: rgba(246, 246, 246, 0.95);
+        padding: 14px 18px;
         font-size: 14px;
         line-height: 1.45;
       }
@@ -319,22 +330,28 @@ responsive_css = """
       }
 
       .hero {
-        height: 535px;
-        background-position: 67% center;
+        background-size: auto 405px;
+        background-position: 72% top;
+        padding-top: 405px;
+      }
+
+      .hero::before {
+        height: 405px;
       }
 
       .hero-content {
-        padding: 0 20px 76px;
+        padding: 24px 20px 32px;
       }
 
       .hero h1 {
         font-size: 34px;
-        max-width: 88%;
+        max-width: none;
         margin-bottom: 12px;
       }
 
       .hero p {
-        width: min(74vw, 330px);
+        width: 100%;
+        max-width: none;
         padding: 12px 16px;
         font-size: 13px;
       }
