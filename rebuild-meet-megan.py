@@ -210,7 +210,7 @@ meet_megan_html = f"""<!DOCTYPE html>
       </div>
 
       <div class="meet-sidebar">
-        <img src="images/megan-vertical.png" alt="Megan Cotter" class="sidebar-photo">
+        <img src="images/megan-best-vertical.png" alt="Megan Cotter" class="sidebar-photo">
         
         <a href="vote.html" class="btn-solid-red">Learn About 3 Ways to Vote</a>
         <br>

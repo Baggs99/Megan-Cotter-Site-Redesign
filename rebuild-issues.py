@@ -28,40 +28,46 @@ custom_styles = """
     }
     
     .issues-page {
-      padding: 60px 20px;
-      max-width: 980px;
+      padding: 55px 20px 70px;
+      max-width: 1040px;
       margin: 0 auto;
       text-align: center;
     }
     .page-title {
-      font-family: var(--font-heading);
-      font-size: 38px;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 42px;
       font-weight: 500;
       color: var(--wix-text);
       margin-bottom: 50px;
       letter-spacing: 1px;
     }
     .issues-container {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 30px;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(280px, 1fr));
+      gap: 34px 38px;
+      align-items: stretch;
     }
     .issue-card {
       background-color: white;
       border: 1px solid #7c94b6;
       border-radius: 8px;
       width: 100%;
-      max-width: 320px;
-      padding: 20px 20px 30px;
+      min-height: 265px;
+      padding: 24px 24px 30px;
       text-align: center;
       display: flex;
       flex-direction: column;
       align-items: center;
+      justify-content: center;
+    }
+    .issue-card:last-child {
+      grid-column: 1 / -1;
+      justify-self: center;
+      width: min(100%, 470px);
     }
     .issue-img {
-      width: 150px;
-      height: 150px;
+      width: 160px;
+      height: 160px;
       border-radius: 50%;
       object-fit: cover;
       margin-bottom: 20px;
@@ -73,28 +79,21 @@ custom_styles = """
       color: var(--wix-text);
       line-height: 1.3;
     }
-    
-    .contact-bubble {
-      position: fixed;
-      right: 0;
-      top: 250px;
-      background-color: #1c52d8;
-      color: white;
-      padding: 10px 15px;
-      border-radius: 20px 0 0 20px;
-      font-weight: 600;
-      font-size: 14px;
-      z-index: 1000;
-      box-shadow: -2px 2px 10px rgba(0,0,0,0.2);
-    }
-    .contact-bubble:hover {
-      background-color: #1541b0;
-    }
-
-    @media (max-width: 800px) {
-      .contact-bubble {
-        top: auto;
-        bottom: 20px;
+    @media (max-width: 760px) {
+      .issues-page {
+        padding: 40px 20px 55px;
+      }
+      .page-title {
+        font-size: 36px;
+        margin-bottom: 35px;
+      }
+      .issues-container {
+        grid-template-columns: 1fr;
+        gap: 26px;
+      }
+      .issue-card:last-child {
+        grid-column: auto;
+        width: 100%;
       }
     }
 """
@@ -110,15 +109,13 @@ issues_html = f"""<!DOCTYPE html>
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@300;400;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
   
 {styles}
 </head>
 <body>
 
 {header}
-
-  <a href="mailto:Megan@MeganCotterRI.com" class="contact-bubble">Contact Megan</a>
 
   <div class="issues-page">
     <h1 class="page-title">What I Stand For</h1>
