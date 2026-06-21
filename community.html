@@ -700,6 +700,276 @@
       }
     }
 
+
+    /* ===================================================================
+       MOBILE OPTIMIZATIONS
+       =================================================================== */
+    @media (max-width: 900px) {
+      body {
+        font-size: 14px;
+        overflow-x: hidden;
+      }
+
+      .container {
+        padding: 0 18px;
+      }
+
+      .demo-banner {
+        font-size: 12px;
+        padding: 7px 14px;
+      }
+
+      header {
+        padding: 5px 0;
+      }
+
+      .header-inner {
+        max-width: 100%;
+        padding: 0 18px;
+        position: relative;
+      }
+
+      .logo-box img {
+        height: 78px;
+      }
+
+      .nav-toggle {
+        width: 34px;
+        height: 26px;
+      }
+
+      .nav-menu {
+        gap: 0;
+      }
+
+      .nav-menu.active {
+        gap: 14px;
+      }
+
+      .nav-menu a {
+        display: inline-block;
+        padding: 6px 0;
+      }
+
+      .nav-menu .active {
+        padding: 8px 16px;
+      }
+
+      .hero {
+        height: 500px;
+        background-position: 63% center;
+      }
+
+      .hero::before {
+        background: linear-gradient(
+          90deg,
+          rgba(12, 30, 68, 0.76) 0%,
+          rgba(12, 30, 68, 0.58) 42%,
+          rgba(12, 30, 68, 0.18) 68%,
+          rgba(12, 30, 68, 0) 88%
+        );
+      }
+
+      .hero-content {
+        align-self: flex-end;
+        padding: 0 24px 58px;
+      }
+
+      .hero h1 {
+        font-size: clamp(34px, 7vw, 44px);
+        max-width: 78%;
+        line-height: 1.05;
+      }
+
+      .hero p {
+        width: min(62vw, 410px);
+        padding: 13px 18px;
+        font-size: 14px;
+        line-height: 1.45;
+      }
+
+      .section-title,
+      .page-title {
+        font-size: 34px;
+        line-height: 1.15;
+        margin-bottom: 32px;
+      }
+
+      .about,
+      .delivering,
+      .priorities,
+      .news,
+      .endorsements,
+      .cta-band {
+        padding: 42px 0;
+      }
+
+      .about-box {
+        padding: 26px 20px;
+      }
+
+      .action-grid,
+      .deliver-grid,
+      .news-grid,
+      .logo-grid,
+      .action-grid-3,
+      .town-boxes {
+        grid-template-columns: 1fr;
+      }
+
+      .action-grid,
+      .deliver-grid,
+      .news-grid,
+      .logo-grid {
+        gap: 20px;
+      }
+
+      .action-card,
+      .deliver-card,
+      .news-card,
+      .vote-card-large,
+      .vote-card-blue,
+      .town-box,
+      .action-card-large {
+        padding: 24px 20px;
+      }
+
+      .prio-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+      }
+
+      .prio-card {
+        width: auto;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+        padding: 20px 12px;
+      }
+
+      .prio-img {
+        width: 104px;
+        height: 104px;
+      }
+
+      .logo-item {
+        height: auto;
+        min-height: 105px;
+      }
+
+      .cta-form {
+        width: 100%;
+      }
+
+      .cta-form input,
+      .btn-solid-white {
+        width: 100%;
+      }
+
+      .meet-megan-page,
+      .issues-page,
+      .get-involved-page,
+      .vote-page,
+      .community-page {
+        padding: 42px 20px 55px;
+      }
+
+      .meet-grid {
+        gap: 28px;
+      }
+
+      .sidebar-photo {
+        max-height: 560px;
+        object-fit: cover;
+      }
+
+      .vote-card-large,
+      .vote-card-blue {
+        width: 100%;
+      }
+
+      .quote-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+      }
+
+      .quote-card {
+        min-height: auto;
+        padding: 28px 24px;
+      }
+
+      .footer-nav {
+        flex-wrap: wrap;
+        gap: 12px 18px;
+        padding: 0 20px;
+      }
+
+      .footer-bottom {
+        padding: 0 16px;
+      }
+
+      .contact-bubble {
+        right: 16px;
+        bottom: 14px;
+        padding: 11px 18px;
+        font-size: 14px;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .demo-banner {
+        font-size: 11px;
+      }
+
+      .header-inner {
+        padding: 0 14px;
+      }
+
+      .logo-box img {
+        height: 68px;
+      }
+
+      .hero {
+        height: 535px;
+        background-position: 67% center;
+      }
+
+      .hero-content {
+        padding: 0 20px 76px;
+      }
+
+      .hero h1 {
+        font-size: 34px;
+        max-width: 88%;
+        margin-bottom: 12px;
+      }
+
+      .hero p {
+        width: min(74vw, 330px);
+        padding: 12px 16px;
+        font-size: 13px;
+      }
+
+      .section-title,
+      .page-title {
+        font-size: 30px;
+      }
+
+      .prio-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .social-icons,
+      .footer-social {
+        gap: 12px;
+      }
+
+      .contact-bubble {
+        right: 12px;
+        bottom: 12px;
+      }
+    }
+
   </style>
 </head>
 <body>
